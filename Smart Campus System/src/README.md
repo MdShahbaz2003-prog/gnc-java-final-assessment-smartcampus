@@ -40,3 +40,10 @@ The **SmartCampus Management System** is a console-based Java application develo
 ## GitHub Submission Requirements
 * **Repository Name**: `gnc-java-final-assessment-smartcampus`
 * **Files Included**: `.java` source files, `README.md`, and execution screenshots.
+
+
+## MCQs
+1 b
+2 a
+3 b
+4 b
